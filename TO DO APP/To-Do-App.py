@@ -76,4 +76,3 @@ def load_tasks():
 
 load_tasks()
 main()
-main()
